@@ -8,6 +8,7 @@ import "datatables.net";
 import {SettingsView} from "./SettingsView";
 import {PepInputView} from "./PepInputView";
 import d3 from "d3";
+import {showMessage} from "../../ui-utils/message-popup";
 
 export const DataSettingsView = SettingsView.extend({
 
@@ -341,6 +342,7 @@ export const DataSettingsView = SettingsView.extend({
         let json_request;
         if (this.model.get("JSONrequest").annotation.config !== undefined){
             json_request = this.form_to_json_request_xi2(form);
+            if (json_request === null) return false; // the problem has been shown
         } else {
             // convert the form data into a JSON request
             json_request = this.form_to_json_request(form);
@@ -384,6 +386,8 @@ export const DataSettingsView = SettingsView.extend({
             // create linkSite JSON
             let pep_noMods = peps[i].replace(/[^A-Z#]+/g , "");
             let link_pos = pep_noMods.indexOf("#")-1;
+            // no # (a linear or noncovalent peptide): -1, which the xi2 annotation reads as unlinked
+            if (link_pos < 0) link_pos = -1;
             let linkSite = {"id": 0, "peptideId": i, "linkSite": link_pos};
             linkSitesJSON.push(linkSite);
         }
@@ -410,6 +414,28 @@ export const DataSettingsView = SettingsView.extend({
             });
         }
         xi2_config.modification.modifications = mods_xi2;
+
+        // xi2 peptides (base_sequence, modification_ids, modification_positions), which the xi2
+        // annotation reads instead of the xi1 sequence. The ids index the modification list just
+        // built from the form, whose names are the modification texts in the form's peptides.
+        for (const pep of peptidesJSON) {
+            pep.base_sequence = pep.sequence.map(aa => aa.aminoAcid).join("");
+            pep.modification_ids = [];
+            pep.modification_positions = [];
+            for (let i = 0; i < pep.sequence.length; i++) {
+                const modName = pep.sequence[i].Modification;
+                if (modName === "") continue;
+                const modId = mods_xi2.findIndex(m => m.name === modName);
+                if (modId === -1) {
+                    showMessage("Can't annotate: modification " + _.escape(modName)
+                        + " is not in the modification table.", "error");
+                    return null;
+                }
+                pep.modification_ids.push(modId);
+                // 1-based residue position (0 would be N-terminal, 32767 C-terminal)
+                pep.modification_positions.push(i + 1);
+            }
+        }
 
         // xi2 config - losses
         let loss_xi2 = Array();
@@ -451,6 +477,10 @@ export const DataSettingsView = SettingsView.extend({
         xi2_config.fragmentation.add_precursor = ions_precursor_xi2;
         // xi2 config - crosslinker # ToDo crosslinkerID
         let cl_id = xi2_request.annotation.crosslinkerID;
+        // TODO: a config may name its crosslinkers as presets (e.g. "crosslinker": "BS3" or
+        // ["BS3", "DSSO"]), which xicommon expands. Then crosslinker[cl_id] is a string (or a
+        // character of one) and setting .mass on it throws, so xi2 Apply fails. Read the
+        // resolved crosslinker from the annotation response's config instead.
         xi2_config.crosslinker[cl_id].mass = parseFloat(form["clModMass"].value);
         // xi2 config - tolerance
         xi2_config.ms2_tol = form["ms2Tol"].value + form["tolUnit"].value;
@@ -666,6 +696,10 @@ export const DataSettingsView = SettingsView.extend({
                     "render": function (data, type, row, meta) {
                         let rowNode = self.modTable.rows(meta.row).nodes().to$();
 
+                        // TODO: for xi2 data row[0] is the modification as written in the peptide,
+                        // e.g. "(cm)", but knownModifications (from the response's
+                        // annotation.modifications) use the config names, e.g. "cm". Nothing
+                        // matches, the mass stays 0, and xi2 Apply then annotates with mass 0.
                         for (let i = 0; i < self.model.knownModifications.length; i++) {
                             if (self.model.knownModifications[i].id === row[0]) {
                                 data = self.model.knownModifications[i].mass;

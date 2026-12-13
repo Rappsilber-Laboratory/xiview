@@ -11,6 +11,7 @@ import {QCwrapperView} from "./QCwrapperView";
 import {ErrorPlotView} from "./ErrorPlotView";
 import d3 from "d3";
 import {showMessage} from "../../ui-utils/message-popup";
+import {adaptAnnotationResponse} from "../../load-spectrum";
 
 export const SpectrumWrapper = Backbone.View.extend({
     events: {
@@ -347,6 +348,8 @@ export const SpectrumWrapper = Backbone.View.extend({
                 if (requestNumber !== this.annotationRequestCount) {
                     return; // superseded by a later request
                 }
+                // xi2 data is annotated in a different format: convert it to the one xiSPEC reads
+                data = adaptAnnotationResponse(json_request, data);
                 if (isNewSpectrum) {
                     this.showNewSpectrum(spectrumRef, data, json_request);
                 } else {

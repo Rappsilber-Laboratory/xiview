@@ -1,0 +1,77 @@
+{
+ "Peptides": [
+  {
+   "base_sequence": "QNCELFEQLGEYKFQNALLVR",
+   "modification_ids": [
+    0
+   ],
+   "modification_positions": [
+    3
+   ]
+  },
+  {
+   "base_sequence": "KQTALVELVK",
+   "modification_ids": [],
+   "modification_positions": []
+  }
+ ],
+ "LinkSite": [
+  {
+   "id": 0,
+   "peptideId": 0,
+   "linkSite": 12
+  },
+  {
+   "id": 0,
+   "peptideId": 1,
+   "linkSite": 0
+  }
+ ],
+ "peaks": [],
+ "annotation": {
+  "returnModSyntax": "Xmod",
+  "precursorCharge": 4,
+  "precursorMZ": -1,
+  "config": {
+   "ms2_tol": "20 ppm",
+   "crosslinker": [
+    "DSSO"
+   ],
+   "fragmentation": {
+    "nterm_ions": [
+     "b"
+    ],
+    "cterm_ions": [
+     "y"
+    ],
+    "add_precursor": true,
+    "losses": [
+     {
+      "specificity": [
+       "S",
+       "T",
+       "D",
+       "E",
+       "cterm"
+      ],
+      "name": "H2O",
+      "mass": 18.01056027
+     }
+    ]
+   },
+   "modification": {
+    "modifications": [
+     {
+      "specificity": [
+       "C"
+      ],
+      "name": "cm",
+      "mass": 57.0215,
+      "type": "fixed"
+     }
+    ]
+   }
+  },
+  "crosslinkerID": 0
+ }
+}

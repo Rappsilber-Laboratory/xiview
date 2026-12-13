@@ -130,7 +130,31 @@
         "cterm_ions": [
           "y"
         ],
-        "add_precursor": true
+        "add_precursor": true,
+        "losses": [
+          {
+            "name": "H2O",
+            "mass": 18.01056027,
+            "specificity": [
+              "S",
+              "T",
+              "D",
+              "E",
+              "cterm"
+            ]
+          },
+          {
+            "name": "NH3",
+            "mass": 17.02654493,
+            "specificity": [
+              "R",
+              "K",
+              "N",
+              "Q",
+              "nterm"
+            ]
+          }
+        ]
       },
       "ms1_tol": "5 ppm",
       "ms2_tol": "10 ppm"

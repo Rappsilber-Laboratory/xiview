@@ -258,10 +258,14 @@ export function buildAnnotationRequest (match) {
         // Clone so downstream mutation (e.g. the spectrum controls form) can't
         // corrupt the config shared by the SIP.
         formatted_data.config = JSON.parse(JSON.stringify(xi2Config));
-        // TODO(verify at runtime): crosslinkerID indexes config.crosslinker[]; without
-        // it convert_to_json_request empties config.crosslinker. Assumes a single
-        // crosslinker (index 0). Also confirm mod_pos convention (annotator may want
-        // 0-based with -1=Nterm / 32767=Cterm rather than the 1-based API positions).
+        addDefaultLosses(formatted_data.config);
+        // crosslinkerID indexes config.crosslinker[]; without it convert_to_json_request
+        // empties config.crosslinker. mod_pos is passed as the API gives it, which is what
+        // the xi2 annotation wants: 0 = N-terminal, 1..n = residue, 32767 = C-terminal.
+        // TODO: send the match's own crosslinker index (the xi2 match JSON's cl, which is
+        // xiSEARCH2's crosslinker_id) instead of 0. With 0, a match made with another
+        // crosslinker of a multi-crosslinker search (e.g. DSSO in a BS3 + DSSO search) is
+        // annotated with the first one: wrong crosslinker mass and stubs.
         if (xi2Config.crosslinker && xi2Config.crosslinker.length) {
             formatted_data.crosslinkerID = 0;
         }
@@ -316,6 +320,121 @@ export function buildAnnotationRequest (match) {
     }
 
     return convert_to_json_request(formatted_data);
+}
+
+/**
+ * Losses in xiSEARCH2 config format ({name, mass, specificity} with "nterm"/"cterm").
+ * New objects on every call.
+ * @param {Array<string>} losses - Loss names (keys of SUPPORTED_LOSSES)
+ * @returns {Array<Object>} Loss objects
+ */
+function xi2LossObjects(losses) {
+    return lossObjects(losses).map(loss => ({
+        name: loss.id,
+        mass: loss.mass,
+        specificity: loss.specificity.map(s => (s === "CTerm" || s === "NTerm") ? s.toLowerCase() : s),
+    }));
+}
+
+/**
+ * Give an xi2 search config H2O and NH3 losses if it defines none, as xi2annotator did
+ * itself (the xi2 annotation in xicommon doesn't).
+ * TODO: look at this again. The search itself used no losses when its config has none,
+ * so the default should perhaps come from the data (the search config, or what the
+ * user chooses) rather than always being H2O and NH3.
+ * @param {Object} config - xi2 search config (a copy, changed in place)
+ * @returns {void}
+ */
+function addDefaultLosses(config) {
+    if (config.fragmentation === undefined) {
+        config.fragmentation = {};
+    }
+    if (config.fragmentation.losses === undefined) {
+        config.fragmentation.losses = xi2LossObjects(DEFAULT_LOSSES);
+    }
+}
+
+/**
+ * Turn a response of the xi2 annotation in xicommon (crosslinking-api's xi2 route) into the
+ * xi2annotator response format that xiSPEC reads: the request echoed back (Peptides,
+ * LinkSite, annotation) with the annotation's xi1-style crosslinker, modifications and
+ * losses blocks added. A response that already has that format (xi2annotator, used for
+ * mzIdentML data) is returned unchanged.
+ * TODO: have xiSPEC read the xi2 response (and its resolved config) directly instead.
+ * @param {Object} request - the annotation request the response answers
+ * @param {Object} response - the annotation response
+ * @returns {Object} the response in xi2annotator format
+ */
+export function adaptAnnotationResponse(request, response) {
+    if (response.annotation !== undefined) {
+        return response; // already xi2annotator format
+    }
+    const config = response.config;
+    // the request's annotation block, as xi2annotator echoed it (including its config)
+    const annotation = JSON.parse(JSON.stringify(request.annotation));
+
+    annotation.calculatedMZ = response.calculatedMZ;
+    // xi2annotator sent "" when the request had no precursor m/z
+    annotation.precursorError = response.precursorError === null ? "" : response.precursorError;
+    annotation.xiVersion = response.xiVersion;
+
+    // modifications as resolved by the annotation (a mass even if the config gives a composition)
+    annotation.modifications = config.modification.modifications.map(mod => ({
+        id: mod.name,
+        aminoAcids: mod.specificity,
+        mass: mod.mass,
+    }));
+
+    // losses: terminal specificities as CTerm/NTerm after the residues; residue specificities in
+    // the syntax xiVIEW asked for (returnModSyntax), as xi2annotator wrote them
+    const returnSyntax = request.annotation.returnModSyntax || config.mod_peptide_syntax;
+    annotation.losses = config.fragmentation.losses.map(loss => {
+        let specificity = loss.specificity.filter(s => s !== "cterm" && s !== "nterm");
+        if (returnSyntax !== config.mod_peptide_syntax) {
+            specificity = specificity.map(s => returnSyntax === "modX"
+                ? s.slice(1) + s[0]
+                : s.slice(-1) + s.slice(0, -1));
+        }
+        if (loss.specificity.includes("cterm")) {
+            specificity.push("CTerm");
+        }
+        if (loss.specificity.includes("nterm")) {
+            specificity.push("NTerm");
+        }
+        return {id: loss.name, specificity: specificity, mass: loss.mass};
+    });
+
+    // the crosslinker used (xi2annotator wrote it whenever the config had one; otherwise the
+    // request's {stubs1: [], stubs2: []} placeholder stays, as it did with xi2annotator)
+    if (response.crosslinkerID !== null && response.crosslinkerID !== undefined) {
+        const crosslinker = config.crosslinker[response.crosslinkerID];
+        // xi2annotator wrote the specificity without nterm/cterm, as xicommon keeps them apart
+        const residuesOnly = s => Array.isArray(s)
+            ? s.map(residuesOnly).filter(x => x !== null)
+            : (s === "nterm" || s === "cterm") ? null : s;
+        annotation.crosslinker = {
+            name: crosslinker.name,
+            modMass: crosslinker.mass,
+            specificity: residuesOnly(crosslinker.specificity),
+        };
+        const stubs = crosslinker.cleavage_stubs || [];
+        if (stubs.length > 0) {
+            const stubStrings = stubs.map(s => s.name + ":" + s.mass + ":" + s.pairs_with.join(""));
+            annotation.crosslinker.stubs1 = stubStrings;
+            annotation.crosslinker.stubs2 = stubStrings.slice();
+            annotation.crosslinker.cleavage_stubs = stubs;
+        }
+    }
+
+    return {
+        Peptides: request.Peptides,
+        // xi2annotator returned no link sites for a single peptide
+        LinkSite: request.Peptides.length === 1 ? [] : request.LinkSite,
+        peaks: response.peaks,
+        clusters: response.clusters,
+        fragments: response.fragments,
+        annotation: annotation,
+    };
 }
 
 export function arrayifyPeptide (seq_mods) {

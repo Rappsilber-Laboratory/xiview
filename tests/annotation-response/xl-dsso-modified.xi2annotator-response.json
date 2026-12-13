@@ -1,0 +1,3308 @@
+{
+ "Peptides": [
+  {
+   "base_sequence": "QNCELFEQLGEYKFQNALLVR",
+   "modification_ids": [
+    0
+   ],
+   "modification_positions": [
+    3
+   ]
+  },
+  {
+   "base_sequence": "KQTALVELVK",
+   "modification_ids": [],
+   "modification_positions": []
+  }
+ ],
+ "LinkSite": [
+  {
+   "id": 0,
+   "peptideId": 0,
+   "linkSite": 12
+  },
+  {
+   "id": 0,
+   "peptideId": 1,
+   "linkSite": 0
+  }
+ ],
+ "peaks": [
+  {
+   "mz": 104.31995,
+   "intensity": 1077.574,
+   "clusterIds": [
+    0
+   ]
+  },
+  {
+   "mz": 110.07077,
+   "intensity": 1154.813,
+   "clusterIds": [
+    1
+   ]
+  },
+  {
+   "mz": 116.98479,
+   "intensity": 1330.395,
+   "clusterIds": [
+    2
+   ]
+  },
+  {
+   "mz": 120.08031,
+   "intensity": 6500.032,
+   "clusterIds": [
+    3
+   ]
+  },
+  {
+   "mz": 126.48923,
+   "intensity": 1215.806,
+   "clusterIds": [
+    4
+   ]
+  },
+  {
+   "mz": 128.27737,
+   "intensity": 1158.139,
+   "clusterIds": [
+    5
+   ]
+  },
+  {
+   "mz": 129.10165,
+   "intensity": 3797.562,
+   "clusterIds": [
+    6
+   ]
+  },
+  {
+   "mz": 130.08585,
+   "intensity": 2611.797,
+   "clusterIds": [
+    7
+   ]
+  },
+  {
+   "mz": 136.07513,
+   "intensity": 9154.673,
+   "clusterIds": [
+    8
+   ]
+  },
+  {
+   "mz": 136.52252,
+   "intensity": 1412.883,
+   "clusterIds": [
+    9
+   ]
+  },
+  {
+   "mz": 137.77832,
+   "intensity": 1248.443,
+   "clusterIds": [
+    10
+   ]
+  },
+  {
+   "mz": 147.11224,
+   "intensity": 8205.349,
+   "clusterIds": [
+    11
+   ]
+  },
+  {
+   "mz": 158.09193,
+   "intensity": 2467.716,
+   "clusterIds": [
+    12
+   ]
+  },
+  {
+   "mz": 167.16905,
+   "intensity": 1281.443,
+   "clusterIds": [
+    13
+   ]
+  },
+  {
+   "mz": 167.72473,
+   "intensity": 2512.719,
+   "clusterIds": [
+    14
+   ]
+  },
+  {
+   "mz": 171.11246,
+   "intensity": 2653.337,
+   "clusterIds": [
+    15
+   ]
+  },
+  {
+   "mz": 175.11104,
+   "intensity": 1862.324,
+   "clusterIds": [
+    16
+   ]
+  },
+  {
+   "mz": 175.11876,
+   "intensity": 29656.39,
+   "clusterIds": [
+    17
+   ]
+  },
+  {
+   "mz": 179.04727,
+   "intensity": 1394.587,
+   "clusterIds": [
+    18
+   ]
+  },
+  {
+   "mz": 187.07079,
+   "intensity": 4281.374,
+   "clusterIds": [
+    19
+   ]
+  },
+  {
+   "mz": 198.08717,
+   "intensity": 1476.271,
+   "clusterIds": [
+    20
+   ]
+  },
+  {
+   "mz": 199.0706,
+   "intensity": 5520.419,
+   "clusterIds": [
+    21
+   ]
+  },
+  {
+   "mz": 209.61055,
+   "intensity": 1414.925,
+   "clusterIds": [
+    22
+   ]
+  },
+  {
+   "mz": 213.0461,
+   "intensity": 2471.667,
+   "clusterIds": [
+    23
+   ]
+  },
+  {
+   "mz": 222.14781,
+   "intensity": 1353.332,
+   "clusterIds": [
+    24
+   ]
+  },
+  {
+   "mz": 226.08147,
+   "intensity": 6771.714,
+   "clusterIds": [
+    25
+   ]
+  },
+  {
+   "mz": 239.17575,
+   "intensity": 2284.68,
+   "clusterIds": [
+    26
+   ]
+  },
+  {
+   "mz": 240.097,
+   "intensity": 3375.53,
+   "clusterIds": [
+    27
+   ]
+  },
+  {
+   "mz": 240.15744,
+   "intensity": 2008.335,
+   "clusterIds": [
+    28
+   ]
+  },
+  {
+   "mz": 242.14937,
+   "intensity": 3585.241,
+   "clusterIds": [
+    29
+   ]
+  },
+  {
+   "mz": 243.10825,
+   "intensity": 10229.1,
+   "clusterIds": [
+    30
+   ]
+  },
+  {
+   "mz": 246.18063,
+   "intensity": 7251.365,
+   "clusterIds": [
+    31
+   ]
+  },
+  {
+   "mz": 246.89699,
+   "intensity": 2236.643,
+   "clusterIds": [
+    32
+   ]
+  },
+  {
+   "mz": 248.7056,
+   "intensity": 2449.125,
+   "clusterIds": [
+    33
+   ]
+  },
+  {
+   "mz": 258.10706,
+   "intensity": 4221.326,
+   "clusterIds": [
+    34
+   ]
+  },
+  {
+   "mz": 274.18701,
+   "intensity": 18420.54,
+   "clusterIds": [
+    35
+   ]
+  },
+  {
+   "mz": 275.08005,
+   "intensity": 2938.509,
+   "clusterIds": [
+    36
+   ]
+  },
+  {
+   "mz": 277.11771,
+   "intensity": 5736.08,
+   "clusterIds": [
+    37
+   ]
+  },
+  {
+   "mz": 290.07974,
+   "intensity": 4378.123,
+   "clusterIds": [
+    38
+   ]
+  },
+  {
+   "mz": 296.10522,
+   "intensity": 2492.893,
+   "clusterIds": [
+    39
+   ]
+  },
+  {
+   "mz": 300.15506,
+   "intensity": 2448.349,
+   "clusterIds": [
+    40
+   ]
+  },
+  {
+   "mz": 340.16962,
+   "intensity": 2509.36,
+   "clusterIds": [
+    41
+   ]
+  },
+  {
+   "mz": 340.73346,
+   "intensity": 2182.615,
+   "clusterIds": [
+    42
+   ]
+  },
+  {
+   "mz": 341.21759,
+   "intensity": 2547.286,
+   "clusterIds": [
+    43
+   ]
+  },
+  {
+   "mz": 342.20258,
+   "intensity": 2422.252,
+   "clusterIds": [
+    44
+   ]
+  },
+  {
+   "mz": 348.41574,
+   "intensity": 2648.273,
+   "clusterIds": [
+    45
+   ]
+  },
+  {
+   "mz": 357.13498,
+   "intensity": 3216.578,
+   "clusterIds": [
+    46
+   ]
+  },
+  {
+   "mz": 359.2645,
+   "intensity": 7292.44,
+   "clusterIds": [
+    47
+   ]
+  },
+  {
+   "mz": 386.11166,
+   "intensity": 11693.4,
+   "clusterIds": [
+    48
+   ]
+  },
+  {
+   "mz": 387.27063,
+   "intensity": 24152.21,
+   "clusterIds": [
+    49
+   ]
+  },
+  {
+   "mz": 395.49078,
+   "intensity": 2912.691,
+   "clusterIds": [
+    50
+   ]
+  },
+  {
+   "mz": 403.1377,
+   "intensity": 3267.656,
+   "clusterIds": [
+    51
+   ]
+  },
+  {
+   "mz": 403.16367,
+   "intensity": 3582.586,
+   "clusterIds": [
+    52
+   ]
+  },
+  {
+   "mz": 404.12137,
+   "intensity": 2730.727,
+   "clusterIds": [
+    53
+   ]
+  },
+  {
+   "mz": 405.17575,
+   "intensity": 9322.017,
+   "clusterIds": [
+    54
+   ]
+  },
+  {
+   "mz": 424.1459,
+   "intensity": 9205.194,
+   "clusterIds": [
+    55
+   ]
+  },
+  {
+   "mz": 429.55704,
+   "intensity": 2408.791,
+   "clusterIds": [
+    56
+   ]
+  },
+  {
+   "mz": 461.19131,
+   "intensity": 5076.191,
+   "clusterIds": [
+    57
+   ]
+  },
+  {
+   "mz": 470.29428,
+   "intensity": 3192.457,
+   "clusterIds": [
+    58
+   ]
+  },
+  {
+   "mz": 475.79361,
+   "intensity": 2516.352,
+   "clusterIds": [
+    59
+   ]
+  },
+  {
+   "mz": 480.78479,
+   "intensity": 2448.314,
+   "clusterIds": [
+    60
+   ]
+  },
+  {
+   "mz": 488.30606,
+   "intensity": 12862.48,
+   "clusterIds": [
+    61
+   ]
+  },
+  {
+   "mz": 491.80048,
+   "intensity": 3859.572,
+   "clusterIds": [
+    62
+   ]
+  },
+  {
+   "mz": 500.35492,
+   "intensity": 17901.03,
+   "clusterIds": [
+    63
+   ]
+  },
+  {
+   "mz": 501.35315,
+   "intensity": 3110.344,
+   "clusterIds": [
+    63
+   ]
+  },
+  {
+   "mz": 515.1546,
+   "intensity": 26967.78,
+   "clusterIds": [
+    64
+   ]
+  },
+  {
+   "mz": 516.15747,
+   "intensity": 3835.899,
+   "clusterIds": [
+    64
+   ]
+  },
+  {
+   "mz": 518.26099,
+   "intensity": 2913.609,
+   "clusterIds": [
+    65
+   ]
+  },
+  {
+   "mz": 532.18359,
+   "intensity": 7357.03,
+   "clusterIds": [
+    66
+   ]
+  },
+  {
+   "mz": 571.39191,
+   "intensity": 15435.13,
+   "clusterIds": [
+    67
+   ]
+  },
+  {
+   "mz": 572.3985,
+   "intensity": 3353.948,
+   "clusterIds": [
+    67
+   ]
+  },
+  {
+   "mz": 582.23248,
+   "intensity": 2752.083,
+   "clusterIds": [
+    68
+   ]
+  },
+  {
+   "mz": 587.37537,
+   "intensity": 7296.048,
+   "clusterIds": [
+    69
+   ]
+  },
+  {
+   "mz": 588.37811,
+   "intensity": 2720.51,
+   "clusterIds": [
+    69
+   ]
+  },
+  {
+   "mz": 627.25574,
+   "intensity": 9371.27,
+   "clusterIds": [
+    70
+   ]
+  },
+  {
+   "mz": 628.23877,
+   "intensity": 20446.0,
+   "clusterIds": [
+    70
+   ]
+  },
+  {
+   "mz": 629.23883,
+   "intensity": 4545.791,
+   "clusterIds": [
+    70
+   ]
+  },
+  {
+   "mz": 645.2644,
+   "intensity": 12698.54,
+   "clusterIds": [
+    71
+   ]
+  },
+  {
+   "mz": 646.26727,
+   "intensity": 4148.49,
+   "clusterIds": [
+    71
+   ]
+  },
+  {
+   "mz": 646.69763,
+   "intensity": 2624.702,
+   "clusterIds": [
+    72
+   ]
+  },
+  {
+   "mz": 664.27466,
+   "intensity": 3701.32,
+   "clusterIds": [
+    73
+   ]
+  },
+  {
+   "mz": 675.4231,
+   "intensity": 26154.19,
+   "clusterIds": [
+    74
+   ]
+  },
+  {
+   "mz": 675.92688,
+   "intensity": 14309.2,
+   "clusterIds": [
+    74
+   ]
+  },
+  {
+   "mz": 685.43524,
+   "intensity": 33691.25,
+   "clusterIds": [
+    75
+   ]
+  },
+  {
+   "mz": 686.43536,
+   "intensity": 7987.579,
+   "clusterIds": [
+    75
+   ]
+  },
+  {
+   "mz": 697.93274,
+   "intensity": 2760.535,
+   "clusterIds": [
+    76
+   ]
+  },
+  {
+   "mz": 698.14093,
+   "intensity": 2936.794,
+   "clusterIds": [
+    77
+   ]
+  },
+  {
+   "mz": 700.46216,
+   "intensity": 8753.339,
+   "clusterIds": [
+    78
+   ]
+  },
+  {
+   "mz": 703.71136,
+   "intensity": 2901.061,
+   "clusterIds": [
+    79
+   ]
+  },
+  {
+   "mz": 752.29633,
+   "intensity": 3013.967,
+   "clusterIds": [
+    80
+   ]
+  },
+  {
+   "mz": 757.29669,
+   "intensity": 2939.461,
+   "clusterIds": [
+    81
+   ]
+  },
+  {
+   "mz": 771.49506,
+   "intensity": 7482.976,
+   "clusterIds": [
+    82
+   ]
+  },
+  {
+   "mz": 772.49866,
+   "intensity": 3670.996,
+   "clusterIds": [
+    82
+   ]
+  },
+  {
+   "mz": 775.30634,
+   "intensity": 11380.93,
+   "clusterIds": [
+    83
+   ]
+  },
+  {
+   "mz": 776.30927,
+   "intensity": 3229.043,
+   "clusterIds": [
+    83
+   ]
+  },
+  {
+   "mz": 779.46002,
+   "intensity": 4339.276,
+   "clusterIds": [
+    84
+   ]
+  },
+  {
+   "mz": 785.47827,
+   "intensity": 9085.49,
+   "clusterIds": [
+    85
+   ]
+  },
+  {
+   "mz": 785.81061,
+   "intensity": 10337.16,
+   "clusterIds": [
+    85
+   ]
+  },
+  {
+   "mz": 786.14398,
+   "intensity": 8964.351,
+   "clusterIds": [
+    85
+   ]
+  },
+  {
+   "mz": 792.33325,
+   "intensity": 9252.149,
+   "clusterIds": [
+    86
+   ]
+  },
+  {
+   "mz": 813.49353,
+   "intensity": 32491.92,
+   "clusterIds": [
+    87
+   ]
+  },
+  {
+   "mz": 814.49664,
+   "intensity": 9612.339,
+   "clusterIds": [
+    87
+   ]
+  },
+  {
+   "mz": 839.83093,
+   "intensity": 9984.145,
+   "clusterIds": [
+    88
+   ]
+  },
+  {
+   "mz": 840.16638,
+   "intensity": 13167.5,
+   "clusterIds": [
+    88
+   ]
+  },
+  {
+   "mz": 840.5072,
+   "intensity": 11287.34,
+   "clusterIds": [
+    88
+   ]
+  },
+  {
+   "mz": 860.849,
+   "intensity": 6782.225,
+   "clusterIds": [
+    89
+   ]
+  },
+  {
+   "mz": 861.354,
+   "intensity": 5912.51,
+   "clusterIds": [
+    89
+   ]
+  },
+  {
+   "mz": 872.54669,
+   "intensity": 23071.12,
+   "clusterIds": [
+    90
+   ]
+  },
+  {
+   "mz": 873.54407,
+   "intensity": 8425.937,
+   "clusterIds": [
+    90
+   ]
+  },
+  {
+   "mz": 896.18268,
+   "intensity": 5612.033,
+   "clusterIds": [
+    91
+   ]
+  },
+  {
+   "mz": 901.85406,
+   "intensity": 9202.754,
+   "clusterIds": [
+    92
+   ]
+  },
+  {
+   "mz": 902.19049,
+   "intensity": 15286.45,
+   "clusterIds": [
+    92
+   ]
+  },
+  {
+   "mz": 902.51862,
+   "intensity": 6595.857,
+   "clusterIds": [
+    92
+   ]
+  },
+  {
+   "mz": 939.88562,
+   "intensity": 12078.4,
+   "clusterIds": [
+    93
+   ]
+  },
+  {
+   "mz": 940.21979,
+   "intensity": 6483.617,
+   "clusterIds": [
+    93
+   ]
+  },
+  {
+   "mz": 958.51086,
+   "intensity": 6451.497,
+   "clusterIds": [
+    94
+   ]
+  },
+  {
+   "mz": 960.56226,
+   "intensity": 51754.06,
+   "clusterIds": [
+    95
+   ]
+  },
+  {
+   "mz": 961.56635,
+   "intensity": 17897.0,
+   "clusterIds": [
+    95
+   ]
+  },
+  {
+   "mz": 963.01599,
+   "intensity": 6855.909,
+   "clusterIds": [
+    96
+   ]
+  },
+  {
+   "mz": 966.54956,
+   "intensity": 8709.602,
+   "clusterIds": [
+    97
+   ]
+  },
+  {
+   "mz": 976.55328,
+   "intensity": 5820.477,
+   "clusterIds": [
+    98
+   ]
+  },
+  {
+   "mz": 982.57495,
+   "intensity": 6096.123,
+   "clusterIds": [
+    99
+   ]
+  },
+  {
+   "mz": 982.9024,
+   "intensity": 8249.664,
+   "clusterIds": [
+    99
+   ]
+  },
+  {
+   "mz": 1000.6061,
+   "intensity": 8420.873,
+   "clusterIds": [
+    100
+   ]
+  },
+  {
+   "mz": 1019.9094,
+   "intensity": 4103.637,
+   "clusterIds": [
+    101
+   ]
+  },
+  {
+   "mz": 1025.9185,
+   "intensity": 4796.463,
+   "clusterIds": [
+    102
+   ]
+  },
+  {
+   "mz": 1031.4269,
+   "intensity": 8061.255,
+   "clusterIds": [
+    103
+   ]
+  },
+  {
+   "mz": 1032.415,
+   "intensity": 5601.393,
+   "clusterIds": [
+    103
+   ]
+  },
+  {
+   "mz": 1049.4302,
+   "intensity": 6031.223,
+   "clusterIds": [
+    104
+   ]
+  },
+  {
+   "mz": 1058.0831,
+   "intensity": 4040.31,
+   "clusterIds": [
+    105
+   ]
+  },
+  {
+   "mz": 1074.2628,
+   "intensity": 6785.071,
+   "clusterIds": [
+    106
+   ]
+  },
+  {
+   "mz": 1074.6099,
+   "intensity": 9404.287,
+   "clusterIds": [
+    106
+   ]
+  },
+  {
+   "mz": 1074.9431,
+   "intensity": 6890.315,
+   "clusterIds": [
+    106
+   ]
+  },
+  {
+   "mz": 1089.2368,
+   "intensity": 3186.522,
+   "clusterIds": [
+    107
+   ]
+  },
+  {
+   "mz": 1117.2383,
+   "intensity": 6506.146,
+   "clusterIds": [
+    108
+   ]
+  },
+  {
+   "mz": 1117.549,
+   "intensity": 3486.894,
+   "clusterIds": [
+    108
+   ]
+  },
+  {
+   "mz": 1131.1254,
+   "intensity": 3693.632,
+   "clusterIds": [
+    109
+   ]
+  },
+  {
+   "mz": 1145.4979,
+   "intensity": 5418.609,
+   "clusterIds": [
+    110
+   ]
+  },
+  {
+   "mz": 1146.4889,
+   "intensity": 3109.448,
+   "clusterIds": [
+    110
+   ]
+  },
+  {
+   "mz": 1159.1455,
+   "intensity": 4111.549,
+   "clusterIds": [
+    111
+   ]
+  },
+  {
+   "mz": 1164.578,
+   "intensity": 3069.252,
+   "clusterIds": [
+    112
+   ]
+  },
+  {
+   "mz": 1173.6404,
+   "intensity": 4371.271,
+   "clusterIds": [
+    113
+   ]
+  },
+  {
+   "mz": 1175.0638,
+   "intensity": 2968.297,
+   "clusterIds": [
+    114
+   ]
+  },
+  {
+   "mz": 1177.71,
+   "intensity": 19721.8,
+   "clusterIds": [
+    115,
+    116
+   ]
+  },
+  {
+   "mz": 1178.2181,
+   "intensity": 21935.26,
+   "clusterIds": [
+    116
+   ]
+  },
+  {
+   "mz": 1178.7131,
+   "intensity": 11562.45,
+   "clusterIds": [
+    115,
+    116
+   ]
+  },
+  {
+   "mz": 1219.5378,
+   "intensity": 3828.89,
+   "clusterIds": [
+    117
+   ]
+  },
+  {
+   "mz": 1228.16,
+   "intensity": 3277.68,
+   "clusterIds": [
+    118
+   ]
+  },
+  {
+   "mz": 1230.1819,
+   "intensity": 2637.82,
+   "clusterIds": [
+    119
+   ]
+  },
+  {
+   "mz": 1230.6969,
+   "intensity": 2742.482,
+   "clusterIds": [
+    119
+   ]
+  },
+  {
+   "mz": 1232.683,
+   "intensity": 3974.163,
+   "clusterIds": [
+    120
+   ]
+  },
+  {
+   "mz": 1247.6014,
+   "intensity": 2701.705,
+   "clusterIds": [
+    121
+   ]
+  },
+  {
+   "mz": 1259.2417,
+   "intensity": 12618.17,
+   "clusterIds": [
+    122,
+    123
+   ]
+  },
+  {
+   "mz": 1259.7408,
+   "intensity": 18768.35,
+   "clusterIds": [
+    123
+   ]
+  },
+  {
+   "mz": 1260.2473,
+   "intensity": 11230.91,
+   "clusterIds": [
+    122,
+    123
+   ]
+  },
+  {
+   "mz": 1276.6573,
+   "intensity": 2924.339,
+   "clusterIds": [
+    124
+   ]
+  },
+  {
+   "mz": 1297.802,
+   "intensity": 2878.605,
+   "clusterIds": [
+    125
+   ]
+  },
+  {
+   "mz": 1323.7585,
+   "intensity": 5094.052,
+   "clusterIds": [
+    126,
+    127
+   ]
+  },
+  {
+   "mz": 1324.2655,
+   "intensity": 9168.657,
+   "clusterIds": [
+    127
+   ]
+  },
+  {
+   "mz": 1324.7677,
+   "intensity": 5134.531,
+   "clusterIds": [
+    126,
+    127
+   ]
+  },
+  {
+   "mz": 1343.7582,
+   "intensity": 4327.846,
+   "clusterIds": [
+    128
+   ]
+  },
+  {
+   "mz": 1344.2625,
+   "intensity": 6555.599,
+   "clusterIds": [
+    128
+   ]
+  },
+  {
+   "mz": 1348.5706,
+   "intensity": 4233.055,
+   "clusterIds": [
+    129
+   ]
+  },
+  {
+   "mz": 1349.8336,
+   "intensity": 5421.899,
+   "clusterIds": [
+    130
+   ]
+  },
+  {
+   "mz": 1350.85,
+   "intensity": 4247.255,
+   "clusterIds": [
+    130
+   ]
+  },
+  {
+   "mz": 1352.2732,
+   "intensity": 35041.97,
+   "clusterIds": [
+    131,
+    132
+   ]
+  },
+  {
+   "mz": 1352.777,
+   "intensity": 36789.91,
+   "clusterIds": [
+    132
+   ]
+  },
+  {
+   "mz": 1353.2766,
+   "intensity": 22782.3,
+   "clusterIds": [
+    131,
+    132
+   ]
+  },
+  {
+   "mz": 1353.7819,
+   "intensity": 5184.604,
+   "clusterIds": [
+    132
+   ]
+  },
+  {
+   "mz": 1408.8195,
+   "intensity": 6281.371,
+   "clusterIds": [
+    133,
+    134
+   ]
+  },
+  {
+   "mz": 1409.3123,
+   "intensity": 11249.9,
+   "clusterIds": [
+    134
+   ]
+  },
+  {
+   "mz": 1409.8177,
+   "intensity": 6666.579,
+   "clusterIds": [
+    133,
+    134
+   ]
+  },
+  {
+   "mz": 1440.3541,
+   "intensity": 2846.292,
+   "clusterIds": [
+    135
+   ]
+  },
+  {
+   "mz": 1472.8455,
+   "intensity": 3044.814,
+   "clusterIds": [
+    136,
+    137
+   ]
+  },
+  {
+   "mz": 1473.3473,
+   "intensity": 2795.796,
+   "clusterIds": [
+    137
+   ]
+  },
+  {
+   "mz": 1473.8357,
+   "intensity": 2571.117,
+   "clusterIds": [
+    136,
+    137
+   ]
+  },
+  {
+   "mz": 1511.6503,
+   "intensity": 3107.592,
+   "clusterIds": [
+    138
+   ]
+  },
+  {
+   "mz": 1538.3694,
+   "intensity": 3421.022,
+   "clusterIds": [
+    139
+   ]
+  },
+  {
+   "mz": 1550.6224,
+   "intensity": 3378.353,
+   "clusterIds": [
+    140
+   ]
+  },
+  {
+   "mz": 1571.4528,
+   "intensity": 3144.356,
+   "clusterIds": [
+    141
+   ]
+  },
+  {
+   "mz": 1611.4226,
+   "intensity": 3504.665,
+   "clusterIds": [
+    142
+   ]
+  },
+  {
+   "mz": 1617.9039,
+   "intensity": 2570.067,
+   "clusterIds": [
+    143
+   ]
+  },
+  {
+   "mz": 1680.3469,
+   "intensity": 2501.668,
+   "clusterIds": [
+    144
+   ]
+  },
+  {
+   "mz": 1710.666,
+   "intensity": 2386.354,
+   "clusterIds": [
+    145
+   ]
+  },
+  {
+   "mz": 1729.0896,
+   "intensity": 2368.488,
+   "clusterIds": [
+    146
+   ]
+  },
+  {
+   "mz": 1744.2289,
+   "intensity": 2579.276,
+   "clusterIds": [
+    147
+   ]
+  },
+  {
+   "mz": 1946.8798,
+   "intensity": 2426.515,
+   "clusterIds": [
+    148
+   ]
+  },
+  {
+   "mz": 1991.0004,
+   "intensity": 2241.505,
+   "clusterIds": [
+    149
+   ]
+  }
+ ],
+ "annotation": {
+  "returnModSyntax": "Xmod",
+  "precursorCharge": 4,
+  "precursorMZ": -1,
+  "config": {
+   "ms2_tol": "20 ppm",
+   "crosslinker": [
+    "DSSO"
+   ],
+   "fragmentation": {
+    "nterm_ions": [
+     "b"
+    ],
+    "cterm_ions": [
+     "y"
+    ],
+    "add_precursor": true,
+    "losses": [
+     {
+      "specificity": [
+       "S",
+       "T",
+       "D",
+       "E",
+       "cterm"
+      ],
+      "name": "H2O",
+      "mass": 18.01056027
+     }
+    ]
+   },
+   "modification": {
+    "modifications": [
+     {
+      "specificity": [
+       "C"
+      ],
+      "name": "cm",
+      "mass": 57.0215,
+      "type": "fixed"
+     }
+    ]
+   }
+  },
+  "crosslinkerID": 0,
+  "calculatedMZ": 972.0036022647965,
+  "precursorError": {
+   "tolerance": -1001028.8027715844,
+   "unit": "ppm"
+  },
+  "crosslinker": {
+   "name": "DSSO",
+   "modMass": 158.0038,
+   "specificity": [
+    [
+     "K",
+     "S",
+     "T",
+     "Y"
+    ]
+   ],
+   "stubs1": [
+    "a:54.010565:st",
+    "s:103.9932:a",
+    "t:85.982635:a"
+   ],
+   "stubs2": [
+    "a:54.010565:st",
+    "s:103.9932:a",
+    "t:85.982635:a"
+   ],
+   "cleavage_stubs": [
+    {
+     "name": "a",
+     "mass": 54.010565,
+     "pairs_with": [
+      "s",
+      "t"
+     ]
+    },
+    {
+     "name": "s",
+     "mass": 103.9932,
+     "pairs_with": [
+      "a"
+     ]
+    },
+    {
+     "name": "t",
+     "mass": 85.982635,
+     "pairs_with": [
+      "a"
+     ]
+    }
+   ]
+  },
+  "modifications": [
+   {
+    "id": "cm",
+    "aminoAcids": [
+     "C"
+    ],
+    "mass": 57.0215
+   }
+  ],
+  "losses": [
+   {
+    "id": "H2O",
+    "specificity": [
+     "S",
+     "T",
+     "D",
+     "E",
+     "CTerm"
+    ],
+    "mass": 18.01056027
+   }
+  ],
+  "xiVersion": "2.0.2"
+ },
+ "clusters": [
+  {
+   "charge": 0,
+   "firstPeakId": 0
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 1
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 2
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 3
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 4
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 5
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 6
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 7
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 8
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 9
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 10
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 11
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 12
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 13
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 14
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 15
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 16
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 17
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 18
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 19
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 20
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 21
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 22
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 23
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 24
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 25
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 26
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 27
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 28
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 29
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 30
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 31
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 32
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 33
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 34
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 35
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 36
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 37
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 38
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 39
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 40
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 41
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 42
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 43
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 44
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 45
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 46
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 47
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 48
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 49
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 50
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 51
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 52
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 53
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 54
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 55
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 56
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 57
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 58
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 59
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 60
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 61
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 62
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 63
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 65
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 67
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 68
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 69
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 71
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 72
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 74
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 77
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 79
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 80
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 81
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 83
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 85
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 86
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 87
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 88
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 89
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 90
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 91
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 93
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 95
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 96
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 99
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 100
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 102
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 105
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 107
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 109
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 110
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 113
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 115
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 116
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 118
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 119
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 120
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 121
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 123
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 124
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 125
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 126
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 128
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 129
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 130
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 133
+  },
+  {
+   "charge": 3,
+   "firstPeakId": 134
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 136
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 137
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 139
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 140
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 141
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 142
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 143
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 143
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 146
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 147
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 148
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 150
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 151
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 152
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 152
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 155
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 156
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 157
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 157
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 160
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 162
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 163
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 165
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 165
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 169
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 169
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 172
+  },
+  {
+   "charge": 1,
+   "firstPeakId": 173
+  },
+  {
+   "charge": 2,
+   "firstPeakId": 173
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 176
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 177
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 178
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 179
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 180
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 181
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 182
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 183
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 184
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 185
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 186
+  },
+  {
+   "charge": 0,
+   "firstPeakId": 187
+  }
+ ],
+ "fragments": [
+  {
+   "name": "Ps",
+   "ionNumber": 10,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 0,
+     "to": 9
+    }
+   ],
+   "type": "P",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "s",
+   "clusterIds": [
+    120
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 120,
+     "calcMZ": 1232.691885805189,
+     "error": -7.208455974571615,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "KQTALVELVK"
+  },
+  {
+   "name": "P+P_H2Ox2",
+   "ionNumber": 21,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 20
+    },
+    {
+     "peptideId": 1,
+     "from": 0,
+     "to": 9
+    }
+   ],
+   "type": "P",
+   "class": "lossy",
+   "nlosses": 2,
+   "stub": "",
+   "clusterIds": [
+    96
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 96,
+     "calcMZ": 962.9983221297965,
+     "error": 18.346729996780294,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 4
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEYKFQNALLVR + KQTALVELVK"
+  },
+  {
+   "name": "P+P_H2Ox3",
+   "ionNumber": 21,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 20
+    },
+    {
+     "peptideId": 1,
+     "from": 0,
+     "to": 9
+    }
+   ],
+   "type": "P",
+   "class": "lossy",
+   "nlosses": 3,
+   "stub": "",
+   "clusterIds": [
+    94
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 94,
+     "calcMZ": 958.4956820622965,
+     "error": 15.835165444682206,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 4
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEYKFQNALLVR + KQTALVELVK"
+  },
+  {
+   "name": "b2",
+   "ionNumber": 2,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 1
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    30
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 30,
+     "calcMZ": 243.108781429599,
+     "error": -2.1859745084824174,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QN"
+  },
+  {
+   "name": "b3",
+   "ionNumber": 3,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 2
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    51
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 51,
+     "calcMZ": 403.139466214309,
+     "error": -4.3811495946357475,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcm"
+  },
+  {
+   "name": "b4",
+   "ionNumber": 4,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 3
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    66
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 66,
+     "calcMZ": 532.182059302279,
+     "error": 2.876267048592019,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmE"
+  },
+  {
+   "name": "b5",
+   "ionNumber": 5,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 4
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    71
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 71,
+     "calcMZ": 645.2661232794089,
+     "error": -2.6706491271363646,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmEL"
+  },
+  {
+   "name": "b5_H2Ox1",
+   "ionNumber": 5,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 4
+    }
+   ],
+   "type": "b",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "",
+   "clusterIds": [
+    70
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 70,
+     "calcMZ": 627.2555630094089,
+     "error": 0.282166634295991,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmEL"
+  },
+  {
+   "name": "b6",
+   "ionNumber": 6,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 5
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    86
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 86,
+     "calcMZ": 792.3345371923989,
+     "error": -1.624556722515184,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELF"
+  },
+  {
+   "name": "b7",
+   "ionNumber": 7,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 6
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    57
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 57,
+     "calcMZ": 461.19220337362395,
+     "error": -1.937096111842037,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 2
+    }
+   ],
+   "sequence": "QNCcmELFE"
+  },
+  {
+   "name": "b7+P_H2Ox2",
+   "ionNumber": 7,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 20
+    },
+    {
+     "peptideId": 1,
+     "from": 0,
+     "to": 6
+    }
+   ],
+   "type": "b",
+   "class": "lossy",
+   "nlosses": 2,
+   "stub": "",
+   "clusterIds": [
+    112
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 112,
+     "calcMZ": 1164.2426688269288,
+     "error": 0.7552724982830555,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 1,
+     "matchedCharge": 3
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEYKFQNALLVR + KQTALVE"
+  },
+  {
+   "name": "b8",
+   "ionNumber": 8,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 7
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    104
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 104,
+     "calcMZ": 1049.435707785649,
+     "error": -5.248330705755689,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELFEQ"
+  },
+  {
+   "name": "b8_H2Ox1",
+   "ionNumber": 8,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 7
+    }
+   ],
+   "type": "b",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "",
+   "clusterIds": [
+    103
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 103,
+     "calcMZ": 1031.4251475156489,
+     "error": 1.6990901911727838,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELFEQ"
+  },
+  {
+   "name": "b10",
+   "ionNumber": 10,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 9
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    117
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 117,
+     "calcMZ": 1219.5412354833488,
+     "error": -2.8170292637995615,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELFEQLG"
+  },
+  {
+   "name": "b11",
+   "ionNumber": 11,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 10
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    129
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 129,
+     "calcMZ": 1348.583828571319,
+     "error": -9.809231757523841,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELFEQLGE"
+  },
+  {
+   "name": "b12",
+   "ionNumber": 12,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 11
+    }
+   ],
+   "type": "b",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    138
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 138,
+     "calcMZ": 1511.647157103869,
+     "error": 2.0791201943501605,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEY"
+  },
+  {
+   "name": "b20t_H2Ox1",
+   "ionNumber": 20,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 19
+    }
+   ],
+   "type": "b",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "t",
+   "clusterIds": [
+    121
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 121,
+     "calcMZ": 1247.0825229130587,
+     "error": 13.78639368543116,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 1,
+     "matchedCharge": 2
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEYKFQNALLV"
+  },
+  {
+   "name": "b20s_H2Ox2",
+   "ionNumber": 20,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 0,
+     "to": 19
+    }
+   ],
+   "type": "b",
+   "class": "lossy",
+   "nlosses": 2,
+   "stub": "s",
+   "clusterIds": [
+    121
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 121,
+     "calcMZ": 1247.0825252780587,
+     "error": 13.784497995665268,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 1,
+     "matchedCharge": 2
+    }
+   ],
+   "sequence": "QNCcmELFEQLGEYKFQNALLV"
+  },
+  {
+   "name": "y1",
+   "ionNumber": 1,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 20,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    17
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 17,
+     "calcMZ": 175.118952190479,
+     "error": -1.0974853183740616,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "R"
+  },
+  {
+   "name": "y1",
+   "ionNumber": 1,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 9,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    11
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 11,
+     "calcMZ": 147.112804180879,
+     "error": -3.8350222615724006,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "K"
+  },
+  {
+   "name": "y1_H2Ox1",
+   "ionNumber": 1,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 9,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "",
+   "clusterIds": [
+    6
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 6,
+     "calcMZ": 129.102243910879,
+     "error": -4.600314146362049,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "K"
+  },
+  {
+   "name": "y2",
+   "ionNumber": 2,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 19,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    35
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 35,
+     "calcMZ": 274.187366103469,
+     "error": -1.2987595820957976,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "VR"
+  },
+  {
+   "name": "y2",
+   "ionNumber": 2,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 8,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    31
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 31,
+     "calcMZ": 246.181218093869,
+     "error": -2.3888657045077446,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "VK"
+  },
+  {
+   "name": "y3",
+   "ionNumber": 3,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 18,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    49
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 49,
+     "calcMZ": 387.271430080599,
+     "error": -2.0659427389874025,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "LVR"
+  },
+  {
+   "name": "y3",
+   "ionNumber": 3,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 7,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    47
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 47,
+     "calcMZ": 359.265282070999,
+     "error": -2.1768621628892433,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "LVK"
+  },
+  {
+   "name": "y4",
+   "ionNumber": 4,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 17,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    63
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 63,
+     "calcMZ": 500.35549405772895,
+     "error": -1.147299741427693,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "LLVR"
+  },
+  {
+   "name": "y4",
+   "ionNumber": 4,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 6,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    61
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 61,
+     "calcMZ": 488.30787515896895,
+     "error": -3.717242873384788,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "ELVK"
+  },
+  {
+   "name": "y4_H2Ox1",
+   "ionNumber": 4,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 6,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "",
+   "clusterIds": [
+    58
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 58,
+     "calcMZ": 470.29731488896897,
+     "error": -6.453128420840276,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "ELVK"
+  },
+  {
+   "name": "y5",
+   "ionNumber": 5,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 16,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    67
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 67,
+     "calcMZ": 571.3926078424389,
+     "error": -1.221301132138452,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "ALLVR"
+  },
+  {
+   "name": "y5",
+   "ionNumber": 5,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 5,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    69
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 69,
+     "calcMZ": 587.3762890719589,
+     "error": -1.564707285680578,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "VELVK"
+  },
+  {
+   "name": "y6",
+   "ionNumber": 6,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 15,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    75
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 75,
+     "calcMZ": 685.4355352835789,
+     "error": -0.4307970096491081,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "NALLVR"
+  },
+  {
+   "name": "y6",
+   "ionNumber": 6,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 4,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    78
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 78,
+     "calcMZ": 700.4603530490889,
+     "error": 2.5796619370103655,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "LVELVK"
+  },
+  {
+   "name": "y6_H2Ox2",
+   "ionNumber": 6,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 4,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "lossy",
+   "nlosses": 2,
+   "stub": "",
+   "clusterIds": [
+    24
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 24,
+     "calcMZ": 222.1512618142823,
+     "error": -15.538125933248367,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 3
+    }
+   ],
+   "sequence": "LVELVK"
+  },
+  {
+   "name": "y7",
+   "ionNumber": 7,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 14,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    87
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 87,
+     "calcMZ": 813.494112788859,
+     "error": -0.7164020609737974,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QNALLVR"
+  },
+  {
+   "name": "y7",
+   "ionNumber": 7,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 3,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    82
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 82,
+     "calcMZ": 771.4974668337989,
+     "error": -3.1196911232438382,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "ALVELVK"
+  },
+  {
+   "name": "y8",
+   "ionNumber": 8,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 13,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    60,
+    95
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 60,
+     "calcMZ": 480.784901584364,
+     "error": -0.2320879121298671,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 2
+    },
+    {
+     "Clusterid": 95,
+     "calcMZ": 960.5625267018489,
+     "error": -0.27765173163914564,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "FQNALLVR"
+  },
+  {
+   "name": "y8",
+   "ionNumber": 8,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 2,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    90
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 90,
+     "calcMZ": 872.5451453022089,
+     "error": 1.7703356662392637,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "TALVELVK"
+  },
+  {
+   "name": "y9",
+   "ionNumber": 9,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 1,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "non-lossy",
+   "nlosses": 0,
+   "stub": "",
+   "clusterIds": [
+    100
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 100,
+     "calcMZ": 1000.6037228074889,
+     "error": 2.3757582116448273,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "QTALVELVK"
+  },
+  {
+   "name": "y9_H2Ox1",
+   "ionNumber": 9,
+   "peptideId": 1,
+   "range": [
+    {
+     "peptideId": 1,
+     "from": 1,
+     "to": 9
+    }
+   ],
+   "type": "y",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "",
+   "clusterIds": [
+    62
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 62,
+     "calcMZ": 491.80021950218395,
+     "error": 0.5296821874278747,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 2
+    }
+   ],
+   "sequence": "QTALVELVK"
+  },
+  {
+   "name": "y16a_H2Ox1",
+   "ionNumber": 16,
+   "peptideId": 0,
+   "range": [
+    {
+     "peptideId": 0,
+     "from": 5,
+     "to": 20
+    }
+   ],
+   "type": "y",
+   "class": "lossy",
+   "nlosses": 1,
+   "stub": "a",
+   "clusterIds": [
+    149
+   ],
+   "clusterInfo": [
+    {
+     "Clusterid": 149,
+     "calcMZ": 1991.0385282703091,
+     "error": -19.149940981989584,
+     "errorUnit": "ppm",
+     "matchedMissingMonoIsotopic": 0,
+     "matchedCharge": 1
+    }
+   ],
+   "sequence": "FEQLGEYKFQNALLVR"
+  }
+ ]
+}

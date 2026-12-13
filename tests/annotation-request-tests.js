@@ -1,7 +1,7 @@
 import {module, test, start} from "qunit";
 import {loadTestData, loadXi2TestData} from "./test-helper";
 import {Peptide} from "../js/clms-model/peptide";
-import {arrayifyPeptide, buildAnnotationRequest, convert_to_json_request, crosslinkerStubs} from "../js/load-spectrum";
+import {adaptAnnotationResponse, arrayifyPeptide, buildAnnotationRequest, convert_to_json_request, crosslinkerStubs} from "../js/load-spectrum";
 import {SpectrumIdentificationProtocol} from "../js/clms-model/mzidentml-metadata/spectrum-identification-protocol";
 import {SearchModification} from "../js/clms-model/mzidentml-metadata/search-modification";
 
@@ -17,6 +17,50 @@ import {SearchModification} from "../js/clms-model/mzidentml-metadata/search-mod
  *   UPDATE_GOLDEN=1 npm test
  * (the runner then exposes window.writeGolden) and review the diff.
  */
+
+// Losses buildAnnotationRequest gives an xi2 config without any (written out here,
+// not derived from the code, so a change to them shows up)
+const XI2_DEFAULT_LOSSES = [
+    {name: "H2O", mass: 18.01056027, specificity: ["S", "T", "D", "E", "cterm"]},
+    {name: "NH3", mass: 17.02654493, specificity: ["R", "K", "N", "Q", "nterm"]},
+];
+
+/**
+ * Fixtures for adaptAnnotationResponse: an xi2 request and the responses of the xi2
+ * annotation in xicommon and of xi2annotator 1.0.4 to it (tests/annotation-response/).
+ * @param {string} name - case name
+ * @returns {Promise<Object>} {request, xicommon, xi2annotator}
+ */
+async function loadResponseCase(name) {
+    const load = async kind => {
+        const resp = await fetch(`./annotation-response/${name}.${kind}.json`, {cache: "no-store"});
+        return resp.json();
+    };
+    return {
+        request: await load("request"),
+        xicommon: await load("xicommon-response"),
+        xi2annotator: await load("xi2annotator-response"),
+    };
+}
+
+/**
+ * A copy of a response without the fragments' sequence strings (xi2annotator wrote them
+ * in Xmod, as xiVIEW asked; xicommon writes them in the config's syntax, modX; xiSPEC
+ * doesn't read them).
+ * @param {Object} response
+ * @returns {Object}
+ */
+function withoutFragmentSequences(response) {
+    const copy = JSON.parse(JSON.stringify(response));
+    copy.fragments.forEach(f => delete f.sequence);
+    return copy;
+}
+
+// TODO: the xi2 test data's search config (test-data/xi2/
+// get_xiview_spectrum_identification_protocols.json) isn't a valid xiSEARCH2 config: its
+// "ac" and "am" modifications have specificity ["nterm"] / ["cterm"], which xicommon
+// rejects (it marks terminal modifications by name, e.g. "ac-"), so neither annotator
+// can annotate with it. The adapter fixtures (annotation-response/) leave those two out.
 
 // Matches used for golden snapshots: [golden case name, match id]
 const XI2_CASES = [
@@ -104,6 +148,26 @@ function fakeMzidMatch(peptides, overrides = {}) {
         fragmentTolerance: () => ({tolerance: 20, unit: "ppm"}),
         ionTypes: () => [{type: "bIon"}, {type: "yIon"}],
         ...overrides
+    };
+}
+
+/**
+ * Stand-in for an xi2 SpectrumMatch with another search config, exposing only what
+ * buildAnnotationRequest reads.
+ * @param {SpectrumMatch} match - xi2 match to copy
+ * @param {Object} config - search config for its protocol
+ * @returns {Object}
+ */
+function xi2MatchWithConfig(match, config) {
+    return {
+        id: match.id,
+        spectraDataId: match.spectraDataId,
+        matchedPeptides: match.matchedPeptides,
+        linkPos1: match.linkPos1,
+        linkPos2: match.linkPos2,
+        precursorCharge: match.precursorCharge,
+        precursorMZ: match.precursorMZ,
+        spectrumIdentificationProtocol: {searchConfig: config},
     };
 }
 
@@ -265,7 +329,10 @@ export async function testSetup() {
             {id: 0, peptideId: 1, linkSite: 0},
         ], "link sites are the match's 1-based s1/s2 minus 1");
         assert.strictEqual(req.annotation.crosslinkerID, 0);
-        assert.deepEqual(req.annotation.config, sipConfig, "config is the search config");
+        const expectedConfig = JSON.parse(JSON.stringify(sipConfig));
+        expectedConfig.fragmentation.losses = XI2_DEFAULT_LOSSES;
+        assert.deepEqual(req.annotation.config, expectedConfig,
+            "config is the search config, with the default losses as it has none");
         assert.notOk("ions" in req.annotation, "xi2 request carries no ions");
         assert.notOk("fragmentTolerance" in req.annotation, "xi2 request carries no fragmentTolerance");
     });
@@ -320,8 +387,9 @@ export async function testSetup() {
     });
 
     test("KNOWN: xi2 linear (s1 = null) sends a link site of -1", function (assert) {
-        // SpectrumMatch does +json.s1, so null becomes 0 and then 0 - 1. The
-        // annotator overwrites LinkSite for single peptides, so this is harmless today.
+        // SpectrumMatch does +json.s1, so null becomes 0 and then 0 - 1. The xi2
+        // annotation reads -1 as unlinked (no crosslinker mass), which is right for a
+        // linear, but only by way of null -> 0 -> -1.
         const req = buildAnnotationRequest(xi2Match("linear-modified"));
         assert.deepEqual(req.LinkSite, [{id: 0, peptideId: 0, linkSite: -1}]);
     });
@@ -583,6 +651,106 @@ export async function testSetup() {
         });
         const alerts = withAlertStub(() => buildAnnotationRequest(fakeMzidMatch([pep])));
         assert.deepEqual(alerts, ["Failed: modification mass is undefined"]);
+    });
+
+    module("Annotation request: default losses (xi2)");
+
+    test("config without losses gets H2O and NH3", function (assert) {
+        const req = buildAnnotationRequest(xi2Match("xl-unmodified"));
+        assert.deepEqual(req.annotation.config.fragmentation.losses, XI2_DEFAULT_LOSSES);
+        assert.notOk("losses" in xi2Match("xl-unmodified").spectrumIdentificationProtocol.searchConfig.fragmentation,
+            "the protocol's config is left alone");
+    });
+
+    test("config with losses, or with an empty list, keeps them", function (assert) {
+        const match = xi2Match("xl-unmodified");
+        const withLosses = (losses) => {
+            const config = JSON.parse(JSON.stringify(match.spectrumIdentificationProtocol.searchConfig));
+            config.fragmentation.losses = losses;
+            return buildAnnotationRequest(xi2MatchWithConfig(match, config)).annotation.config.fragmentation.losses;
+        };
+        const h2o = [{name: "H2O", mass: 18.01056027, specificity: ["S", "T"]}];
+        assert.deepEqual(withLosses(h2o), h2o);
+        assert.deepEqual(withLosses([]), [], "an explicit empty list means no losses");
+    });
+
+    test("config without a fragmentation block gets one with the losses", function (assert) {
+        const match = xi2Match("xl-unmodified");
+        const config = JSON.parse(JSON.stringify(match.spectrumIdentificationProtocol.searchConfig));
+        delete config.fragmentation;
+        assert.deepEqual(buildAnnotationRequest(xi2MatchWithConfig(match, config)).annotation.config.fragmentation,
+            {losses: XI2_DEFAULT_LOSSES});
+    });
+
+    module("Annotation response: adaptAnnotationResponse");
+
+    test("an xi2annotator response is returned unchanged", async function (assert) {
+        const c = await loadResponseCase("xl-unmodified");
+        const copy = JSON.parse(JSON.stringify(c.xi2annotator));
+        assert.strictEqual(adaptAnnotationResponse(c.request, c.xi2annotator), c.xi2annotator, "same object");
+        assert.deepEqual(c.xi2annotator, copy, "not modified");
+    });
+
+    test("crosslinked, unmodified (BS3): identical to xi2annotator's response", async function (assert) {
+        const c = await loadResponseCase("xl-unmodified");
+        assert.deepEqual(adaptAnnotationResponse(c.request, c.xicommon), c.xi2annotator);
+    });
+
+    test("crosslinked, modified (DSSO, cm, stubs): as xi2annotator's apart from the fragment sequences' syntax",
+        async function (assert) {
+            const c = await loadResponseCase("xl-dsso-modified");
+            const adapted = adaptAnnotationResponse(c.request, c.xicommon);
+            assert.deepEqual(withoutFragmentSequences(adapted), withoutFragmentSequences(c.xi2annotator));
+            assert.deepEqual(adapted.annotation.crosslinker.stubs1, ["a:54.010565:st", "s:103.9932:a", "t:85.982635:a"]);
+            assert.deepEqual(adapted.annotation.crosslinker.cleavage_stubs.map(s => s.name), ["a", "s", "t"]);
+            assert.deepEqual(adapted.annotation.modifications, [{id: "cm", aminoAcids: ["C"], mass: 57.0215}]);
+            assert.deepEqual(adapted.annotation.losses, [{id: "H2O", specificity: ["S", "T", "D", "E", "CTerm"], mass: 18.01056027}]);
+            assert.ok(adapted.fragments.some(f => f.sequence.includes("cmC")), "fragment sequences in modX");
+        });
+
+    test("linear: no crosslinker mass in the precursor (xi2annotator 1.0.4 added it)", async function (assert) {
+        const c = await loadResponseCase("linear");
+        const adapted = adaptAnnotationResponse(c.request, c.xicommon);
+        const differing = r => {
+            const copy = withoutFragmentSequences(r);
+            delete copy.annotation.calculatedMZ;
+            delete copy.annotation.precursorError;
+            return copy;
+        };
+        assert.deepEqual(differing(adapted), differing(c.xi2annotator), "the rest is as xi2annotator's");
+        // AKT + proton, charge 1
+        const akt = 71.03711 + 128.09496 + 101.04768 + 18.010565;
+        assert.ok(Math.abs(adapted.annotation.calculatedMZ - (akt + 1.00727646688)) < 1e-3,
+            `calculatedMZ ${adapted.annotation.calculatedMZ} is the peptide's`);
+        assert.ok(Math.abs(c.xi2annotator.annotation.calculatedMZ - adapted.annotation.calculatedMZ - 138.06808) < 1e-3,
+            "xi2annotator's is BS3 heavier");
+        assert.deepEqual(adapted.LinkSite, [], "no link sites for a single peptide, as before");
+    });
+
+    test("no precursor m/z: precursorError is \"\" as xi2annotator sent it", function (assert) {
+        const request = {Peptides: [{}], LinkSite: [], annotation: {returnModSyntax: "Xmod"}};
+        const response = {
+            peaks: [], clusters: [], fragments: [], linkSites: [], calculatedMZ: 300, precursorError: null,
+            config: {mod_peptide_syntax: "modX", modification: {modifications: []}, fragmentation: {losses: []}, crosslinker: []},
+            crosslinkerID: null, xiVersion: "2.0.2",
+        };
+        const adapted = adaptAnnotationResponse(request, response);
+        assert.strictEqual(adapted.annotation.precursorError, "");
+        assert.strictEqual(adapted.annotation.calculatedMZ, 300);
+    });
+
+    test("loss specificities: modification residues turned into Xmod, terminal ones as NTerm/CTerm", function (assert) {
+        const request = {Peptides: [{}], LinkSite: [], annotation: {returnModSyntax: "Xmod"}};
+        const response = {
+            peaks: [], clusters: [], fragments: [], linkSites: [], calculatedMZ: 1, precursorError: null,
+            config: {
+                mod_peptide_syntax: "modX", modification: {modifications: []}, crosslinker: [],
+                fragmentation: {losses: [{name: "CH4SO", mass: 63.998285, specificity: ["oxM", "nterm"]}]},
+            },
+            crosslinkerID: null, xiVersion: "2.0.2",
+        };
+        assert.deepEqual(adaptAnnotationResponse(request, response).annotation.losses,
+            [{id: "CH4SO", specificity: ["Mox", "NTerm"], mass: 63.998285}]);
     });
 
     module("Annotation request: golden files");

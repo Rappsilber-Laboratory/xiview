@@ -1,0 +1,61 @@
+{
+ "LinkSite": [
+  {
+   "id": 0,
+   "peptideId": 0,
+   "linkSite": -1
+  }
+ ],
+ "Peptides": [
+  {
+   "base_sequence": "AKT",
+   "modification_ids": [],
+   "modification_positions": []
+  }
+ ],
+ "annotation": {
+  "returnModSyntax": "Xmod",
+  "precursorMZ": 297.509118,
+  "precursorCharge": 1,
+  "config": {
+   "ms2_tol": "10 ppm",
+   "crosslinker": [
+    "BS3"
+   ],
+   "fragmentation": {
+    "nterm_ions": [
+     "b"
+    ],
+    "cterm_ions": [
+     "y"
+    ],
+    "add_precursor": true,
+    "losses": [
+     {
+      "name": "H2O",
+      "mass": 18.01056027,
+      "specificity": [
+       "S",
+       "T",
+       "D",
+       "E",
+       "cterm"
+      ]
+     },
+     {
+      "name": "NH3",
+      "mass": 17.02654493,
+      "specificity": [
+       "R",
+       "K",
+       "N",
+       "Q",
+       "nterm"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "peaks": []
+}
